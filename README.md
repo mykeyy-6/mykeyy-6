@@ -1,68 +1,60 @@
 # Mohammed Hesham
-### Full-Stack Developer | AI & Automation | CS Student @ AASTMT
 
-> Building intelligent systems that automate real business problems.
-> Currently learning agentic AI development with Claude Code and n8n.
+**AI Engineering · Data Engineering · Backend & Workflow Automation**  
+3rd-Year Computer Science Student @ AASTMT · Cairo, Egypt
 
----
-
-## 🚀 Live Projects
-
-| Project | Description | Stack | Link |
-|---------|-------------|-------|------|
-| **FitLogic** | B2B gym management SaaS | Next.js, TypeScript, Tailwind | [Live](https://fitlogic-ai.vercel.app) |
-| **Juxta Hermes** | Crypto signal SaaS with Telegram delivery | Python, Next.js, NOWPayments | [Live](https://juxta-hermes.vercel.app) |
-
+Building practical machine learning pipelines, data systems, and automated backend workflows that solve real operational problems.
 
 ---
 
-## 🛠️ Tech Stack
+## Featured Projects
 
-**Languages:** Python · JavaScript · TypeScript · Java · PHP  
-**Frontend:** Next.js · React · Tailwind CSS  
-**Backend:** Flask · Spring Boot · Node.js  
-**Databases:** MySQL · MongoDB  
-**AI/ML:** Gemini API · MediaPipe · OpenAI API  
-**Automation:** n8n · Telegram Bot API · Webhooks  
-**Tools:** Docker · Git · Vercel · Railway · Render  
+### 1. MacroPulse AI — Nutrition & Obesity Risk Classification Pipeline
+End-to-end supervised machine learning system built to classify multi-class nutritional and obesity risk levels from biometric and behavioral lifestyle features.
+- **Pipeline & Modeling:** Built modular training and evaluation scripts in **Python** and **Scikit-learn**, comparing biometric-only baselines against full lifestyle and dietary habit feature sets.
+- **Data Engineering & Validation:** Implemented exploratory data analysis (EDA), `RobustScaler` and `LabelEncoder` preprocessing, stratified cross-validation, and serialized `.joblib` model artifacts for reproducible inference.
+- **Stack:** `Python` · `Scikit-learn` · `Pandas` · `NumPy` · `Joblib`
 
----
+### 2. MacroPulse — Macronutrient Tracking & Remote Coaching System
+Full software engineering architecture and system specification (`SRS v3.0`) for a multi-role nutrition tracking and remote coaching platform with optional Bluetooth Low Energy (BLE) smart kitchen scale integration.
+- **Requirements & Architecture:** Engineered **23 conflict-free Functional Requirements** and **16 Non-Functional Requirements** across Trainee, Coach, and Admin roles with strict Role-Based Access Control (RBAC).
+- **System Modeling:** Designed complete technical blueprints including **Level-1 DFD**, **UML Class, Sequence, Activity & State Machine diagrams**, **Relational ERD**, and a decoupled **REST API** specification.
+- **Stack:** `PostgreSQL` · `REST APIs` · `UML 2.5` · `BLE GATT Protocol` · `System Design`
 
-## 📌 Featured Work
-
-
-### 💪 FitLogic — Gym Management SaaS
-B2B platform for gym owners and personal trainers.
-- Member management, attendance tracking, progress logging
-- Built with Next.js 15, TypeScript, Tailwind CSS
-- Targeting Egyptian and international gym market
-- [Live Demo](https://fitlogic-ai.vercel.app)
-
-### 📡 Juxta Hermes — Crypto Signal Platform
-Multi-confirmed crypto signal delivery via Telegram.
-- 4-layer confirmation: RSI + Volume + EMA 200 + dual timeframe
-- Three subscription tiers with crypto billing via NOWPayments
-- Python backend + Next.js frontend
-- [Live](https://juxta-hermes.vercel.app)
+### 3. AI & n8n Workflow Automation Pipelines
+Self-hosted and cloud automation workflows designed to eliminate repetitive manual operations across APIs, webhooks, and LLM pipelines.
+- **Workflow Orchestration:** Built event-driven automation pipelines connecting **n8n**, **Python (FastAPI)**, **Webhooks**, and **REST APIs**.
+- **LLM Integration:** Integrated cloud and local language models (**Gemini API**, **Ollama**) for structured JSON extraction, prompt routing, and automated task execution.
+- **Stack:** `n8n` · `Python` · `FastAPI` · `Docker` · `Gemini API` · `Ollama`
 
 ---
 
-## 🏆 Highlights
+## Technical Stack
 
-- 🎓 3rd Year CS Student @ AASTMT (ABET-CAC Accredited)
-- 🥊 ECPC Competitive Programming Contestant 2026
-- 🤖 Building with Claude Code and AI automation tools
-- 🌍 Open to remote work — based in Egypt (UTC+2)
-
----
-
-## 📫 Contact
-
-- Email: mohammed.hesh.yossry@gmail.com
-- LinkedIn: (https://www.linkedin.com/in/etsh06/)
-- Location: Cairo, Egypt
+| Domain | Technologies |
+| :--- | :--- |
+| **Languages** | Python · SQL · Java · C++ · JavaScript / TypeScript · PHP |
+| **AI & Machine Learning** | Scikit-learn · Pandas · NumPy · Gemini API · Ollama (Local LLMs) |
+| **Data & Databases** | PostgreSQL · MySQL · Relational Schema Design · ETL & Data Pipelines |
+| **Backend & Automation** | FastAPI · n8n · REST APIs · Webhooks · Spring Boot · Flask |
+| **DevOps & Tools** | Docker · Git & GitHub · Linux / Windows · Hoppscotch / Postman |
 
 ---
 
-*Currently focused on agentic AI development and automation systems.*
-*Available for remote freelance and full-time opportunities.*
+## Education & Experience
+
+- **B.Sc. in Computer Science (3rd Year)** — *Arab Academy for Science, Technology and Maritime Transport (AASTMT)*  
+  ABET-CAC Accredited · Coursework in Artificial Intelligence & Machine Learning, Database Systems, Software Engineering, Computer Networks, Cryptography & Cybersecurity, and Data Structures & Algorithms.
+- **Virtual Banking & Digital Finance Intern** — *Commercial International Bank (CIB)* *(Summer 2026)*  
+  Completed intensive training across data analytics, generative AI applications in banking, digital finance, and sustainable finance frameworks.
+- **IBM Data Engineering Specialization** — *Coursera*  
+  Hands-on training in Python for data engineering, relational database administration, SQL querying, and ETL pipeline design.
+
+---
+
+## Contact
+
+- **GitHub:** [github.com/mykeyy-6](https://github.com/mykeyy-6)
+- **LinkedIn:** [linkedin.com/in/etsh06](https://www.linkedin.com/in/etsh06/)
+- **Email:** mohammed.hesh.yossry@gmail.com
+- **Location:** Cairo, Egypt (UTC+2)
