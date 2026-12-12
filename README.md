@@ -1,7 +1,7 @@
 # Mohammed Hesham
 
 **AI Engineering · Data Engineering · Backend & Workflow Automation**  
-3rd-Year Computer Science Student @ AASTMT · Cairo, Egypt
+3rd-Year Software Engineering Student @ AASTMT · Cairo, Egypt
 
 Building practical machine learning pipelines, data systems, and automated backend workflows that solve real operational problems.
 
@@ -43,8 +43,8 @@ Self-hosted and cloud automation workflows designed to eliminate repetitive manu
 
 ## Education & Experience
 
-- **B.Sc. in Computer Science (3rd Year)** — *Arab Academy for Science, Technology and Maritime Transport (AASTMT)*  
-  ABET-CAC Accredited · Coursework in Artificial Intelligence & Machine Learning, Database Systems, Software Engineering, Computer Networks, Cryptography & Cybersecurity, and Data Structures & Algorithms.
+- **B.Sc. in Software Engineering (3rd Year)** — *Arab Academy for Science, Technology and Maritime Transport (AASTMT)*  
+  ABET-CAC Accredited · Coursework in Software Engineering & Requirements Architecture, Artificial Intelligence & Machine Learning, Database Systems, Computer Networks, Cryptography & Cybersecurity, and Data Structures & Algorithms.
 - **Virtual Banking & Digital Finance Intern** — *Commercial International Bank (CIB)* *(Summer 2026)*  
   Completed intensive training across data analytics, generative AI applications in banking, digital finance, and sustainable finance frameworks.
 - **IBM Data Engineering Specialization** — *Coursera*  
@@ -54,7 +54,4 @@ Self-hosted and cloud automation workflows designed to eliminate repetitive manu
 
 ## Contact
 
-- **GitHub:** [github.com/mykeyy-6](https://github.com/mykeyy-6)
-- **LinkedIn:** [linkedin.com/in/etsh06](https://www.linkedin.com/in/etsh06/)
-- **Email:** mohammed.hesh.yossry@gmail.com
-- **Location:** Cairo, Egypt (UTC+2)
+-
